@@ -5,9 +5,7 @@ const app = express();
 const routesUser = require('./userRoutes');
 const passwordRoutes = require('./passwordRoutes'); // ajoute par Enzo
 
-mongoose.connect('mongodb+srv://hamzaaqel_db_user:9W6uHUkpaWI8RmEY@projet3225-cluster.toxwzlg.mongodb.net/?appName=projet3225-cluster')
-  .then(() => console.log('Connexion à MongoDB réussie !'))
-  .catch((error) => console.log('Connexion à MongoDB échouée !' + error));
+
 
 app.use(express.json());
 
